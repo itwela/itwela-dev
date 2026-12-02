@@ -1,5 +1,6 @@
 export const OPENROUTER_MODELS = [
-  'arcee-ai/trinity-large-preview:free',
+  'google/gemma-4-31b-it:free',
+  'google/gemini-3.1-flash-lite',
 ] as const
 
 export const DEFAULT_MODEL_LABEL = OPENROUTER_MODELS[0]
